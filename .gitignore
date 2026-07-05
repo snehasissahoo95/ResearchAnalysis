@@ -1,0 +1,98 @@
+# General
+# See https://git-scm.com/docs/gitignore for more info
+
+# Ignore everything by default (uncomment if you want a whitelist approach)
+# *
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+parts/
+bin/
+var/
+sdist/
+wheels/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+hypothesis/
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Pyre
+.pyre/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+secrets.json
+
+# Logs
+*.log
+
+# Database files
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Chroma Vector Database (local persistence)
+chroma_db/
+
+# Data files (large binaries) - adjust as needed
+# Ignore raw/large PDFs, datasets, and exports that shouldn't be checked in
+data/*.pdf
+data/*.zip
+
+# Local model cache or artifacts (adjust if you store models in repo)
+models/
+
+# Misc
+*.bak
+*.old
+*.orig
+~*
